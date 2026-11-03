@@ -13,6 +13,7 @@ A backup list of apps/software to not forget...
 ## Internet Browsing
 
 - [Chromium]()
+- [Librewolf]()
 
 ## File & Asset Management
 
